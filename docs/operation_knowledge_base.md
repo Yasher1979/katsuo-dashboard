@@ -204,7 +204,7 @@
 - 検証: CSVから表示JSONを再生成し、相場ルール検証と対象日・港・船のCSV/JSON一致を確認。
 
 ### 2026-12-14 ニュース自動取得の停止・撤去
-- 画面からニュース表示を外した後も `.github/workflows/update_news.yml` が1日2回の定期実行を続けていた。GitHub Actions の実行履歴で最終実行を確認。
+- 画面からニュース表示を外した後も `.github/workflows/update_news.yml` が1日2回の定期実行を続けていた。2026-12-14の最終実行はPythonセットアップで失敗し、取得スクリプトには到達していなかった。
 - 再発防止としてワークフローと `scripts/update_news.py` を削除し、手動メモ内のニュースサンプルを除去。引き継ぎマニュアルも手動の相場メモのみを案内するよう更新。
 - `requirements.txt` はニュース取得専用の feedparser / google-generativeai を外し、既存の焼津取得スクリプトが使う requests のみ残す。
 
