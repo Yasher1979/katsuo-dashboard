@@ -11,7 +11,7 @@
 *   **フロントエンド**: `web/index.html`, `web/index.css`, `web/dashboard.js`
 *   **データソース (マスター)**: 
     *   `data/market_input.csv` (相場価格の元データ)
-    *   `data/market_insights.json` (相場日誌・ニュースデータ)
+    *   `data/market_insights.json` (手動管理の相場メモ)
     *   `data/bid_schedule.json` (入札予定データ)
 *   **データ処理スクリプト**: `scripts/` フォルダ内のPythonスクリプト群（CSVから表示用JSONを生成）
 
@@ -36,7 +36,7 @@ AIやエンジニアを頼らずとも、手動でのデータ更新は可能で
    *   一番下の行に、新しい日付と各港の価格・水揚量データを追記して上書き保存します。
 2. **相場日誌の更新**:
    *   `data/market_insights.json` をメモ帳等で開きます。
-   *   既存のフォーマットに倣って、新しい日付とニュースを追記します。
+   *   既存のフォーマットに倣って、相場に関する手動メモを追記します。
 3. **表示データの生成**:
    *   ターミナル（コマンドプロンプト）で `python scripts/process_market_data.py` を実行すると、CSVから表示用のデータが自動生成されます。
 4. **全世界への公開（デプロイ）**:
