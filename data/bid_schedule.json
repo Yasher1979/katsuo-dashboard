@@ -1,5 +1,20 @@
 [
   {
+    "id": "20261214_nikkomaru11_east",
+    "delivery_date": "2026-12-14",
+    "vessel_name": "11 日光丸 (東沖)",
+    "bid_date": "2026-12-14",
+    "tonnage": 388.0,
+    "port": "焼津",
+    "is_latest": false,
+    "items": [
+      {"category": "一本釣", "size": "7.0kg上", "type": "入札", "volume": 320.0},
+      {"category": "一本釣", "size": "4.5kg上", "type": "入札", "volume": 50.0},
+      {"category": "一本釣", "size": "2.5kg上", "type": "入札", "volume": 15.0},
+      {"category": "一本釣", "size": "1.5kg上", "type": "入札", "volume": 3.0}
+    ]
+  },
+  {
     "id": "20261130_koyomaru78",
     "delivery_date": "2026-11-30",
     "vessel_name": "78 光洋丸",
